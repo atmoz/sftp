@@ -96,8 +96,8 @@ docker run \
     'foo:$1$0G2g0GSt$ewU0t6GXG15.0hWoOX8X9.:e:1001'
 ```
 
-Tip: you can use this Python code to generate encrypted passwords:  
-`docker run --rm python:alpine python -c "import crypt; print(crypt.crypt('YOUR_PASSWORD'))"`
+Tip: you can generate a SHA-512 encrypted password with OpenSSL:  
+`openssl passwd -6 'YOUR_PASSWORD'`
 
 ## Logging in with SSH keys
 
